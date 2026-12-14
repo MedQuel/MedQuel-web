@@ -25,7 +25,7 @@ const Hero = () => {
 
       <nav className='relative z-10 flex items-center justify-between px-8 py-6 lg:px-16'>
         <div className='flex items-center gap-3'>
-          <img src='/favicon/favicon-96x96.png' alt='Medquel logo' className='h-8 w-8 object-contain' />
+          {/* <img src='/favicon/favicon-96x96.png' alt='Medquel logo' className='h-8 w-8 object-contain' /> */}
           <div className='f-display text-xl tracking-tight'>
             MED<span className='text-[#C6F135]'>QUEL</span>
           </div>
