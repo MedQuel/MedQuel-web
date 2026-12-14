@@ -10,6 +10,10 @@ const faqs = [
     answer: 'MedQuel is a gamified medical learning quiz platform designed specifically for medical aspirants. It transforms medical education into exciting quiz battles, competitive contests, social networking, and advanced analytics to make learning medical concepts fun, engaging, and effective through play.',
   },
   {
+    question: 'How MedQuel provides value to the users. ',
+    answer: 'MedQuel transforms medical preparation into an engaging daily habit through focused quizzes, challenges, and personalized study plans. Users can track their progress, compete with peers, and maintain motivation, making their learning journey effective and enjoyable. ',
+  },
+  {
     question: 'Is MedQuel free to use?',
     answer: 'Yes! MedQuel offers a robust free plan that includes access to basic quizzes, limited challenges, weekly contests, and basic analytics. We also offer a Premium plan with unlimited quiz attempts, advanced analytics, exclusive contests, and an ad-free experience.',
   },
