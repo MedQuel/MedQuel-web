@@ -14,6 +14,7 @@ export const env = {
   appScheme: read('VITE_APP_SCHEME', 'medquel'),
   androidPackage: read('VITE_ANDROID_PACKAGE', 'com.medquel.app'),
   apiUrl: read('VITE_API_URL', '', true),
+  web3formsAccessKey: read('VITE_WEB3FORMS_KEY', '', true),
 
   firebase: {
     apiKey: read('VITE_FIREBASE_API_KEY', '', true),
