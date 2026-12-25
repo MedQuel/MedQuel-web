@@ -5,12 +5,7 @@ import { SITE } from "../../config/site";
 import PageShell from "../../components/PageShell";
 
 const items = [
-  // {
-  //   icon: Phone,
-  //   label: "Phone",
-  //   value: SITE.supportPhone,
-  //   href: `tel:${SITE.supportPhone.replace(/\s/g, "")}`,
-  // },
+ 
   {
     icon: MapPin,
     label: "Registered address",
