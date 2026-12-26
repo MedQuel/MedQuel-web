@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import Snowfall from './pages/legal/SnowFallNative';
 
 import Home from './pages/Home';
 import { AuthProvider } from './context/AuthContext';
@@ -45,6 +46,7 @@ export default function App() {
     <BrowserRouter>
       <AuthProvider>
         <ScrollManager />
+        <Snowfall></Snowfall>
         <Suspense fallback={<PageLoader />}>
           <Routes>
             <Route path='/' element={<Home />} />
